@@ -1,0 +1,19 @@
+# SQL Data Analysis
+
+## Tools
+- MySQL Workbench
+- SQL
+
+## Dataset
+Dataset for Data Analytics.csv
+
+## Concepts Covered
+- SELECT
+- WHERE
+- ORDER BY
+- GROUP BY
+- COUNT
+- SUM
+- AVG
+- HAVING
+- LIMIT
